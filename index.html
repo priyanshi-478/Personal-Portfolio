@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <link rel="shortcut icon" href="./PNGs/imresizer-1696230626830.jpg" type="image/x-icon">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Priyanshi Agrawal - Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+     <link rel="stylesheet" href="mediaqueries.css" />
+</head>
+<body>
+    <header>
+        <nav id="desktop-nav">
+      <div class="logo"><img src="./PNGs/coder.png" alt=""></div>
+      <div>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills & interests">Skills & Interests</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+    </header>
+
+    <nav id="hamburger-nav">
+      <div class="logo">Priyanshi Agrawal</div>
+      <div class="hamburger-menu">
+        <div class="hamburger-icon" onclick="toggleMenu()">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <div class="menu-links">
+          <li><a href="#about" onclick="toggleMenu()">About</a></li>
+          <li><a href="#skills & interests" onclick="toggleMenu()">Skills & Interests</a></li>
+          <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+          <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+        </div>
+      </div>
+    </nav>
+    <section id="profile">
+      <div class="section__pic-container">
+        <img src="profilepicture.png" alt=" Priyanshi profile picture" />
+      </div>
+      <div class="section__text">
+        <p class="section__text__p1">Hello, I'm</p>
+        <h1 class="title">Priyanshi Agrawal </h1>
+        <p class="section__text__p2">Data analytics and web development</p>
+        <div class="btn-container">
+          <!-- <button
+            class="btn btn-color-2"
+            onclick="window.open('./assets/resume-example.pdf')"
+          >
+            Download CV
+          </button> -->
+          <button class="btn btn-color-1" onclick="location.href='./#contact'">
+            Contact Info
+          </button>
+        </div>
+        <div id="socials-container">
+          <img
+            src="linkedin.png"
+            alt="My LinkedIn profile"
+            class="icon"
+            onclick="location.href='https://www.linkedin.com/in/priyanshi-agrawal-51b60b2a2/'"
+          />
+          <img
+            src="github.png"
+            alt="My Github profile"
+            class="icon"
+            onclick="location.href='https://github.com/priyanshi-478'"
+          />
+        </div>
+      </div>
+    </section>
+    <section id="about" class="about fade-in">
+        <h2>About Me</h2>
+        <p>
+            I’m a passionate and creative individual with a strong background in technology and a keen interest in AI and web development.
+            My journey has been shaped by curiosity and a drive to turn ideas into meaningful projects. I strive for excellence in everything I do and love
+            collaborating with others to build solutions that make a difference.
+        </p>
+    </section>
+
+    <section id="skills & interests" class="skills fade-in">
+        <h2>Skills</h2>
+        <ul>
+            <li>HTML, CSS, JavaScript</li>
+            <li>Python, Machine Learning</li>
+            <li>UI/UX Design</li>
+        </ul>
+
+        <h2>Interests</h2>
+        <ol>
+            <li>AI and Automation</li>
+            <li>Creative Writing</li>
+            <li>Problem Solving</li>
+        </ol>
+    </section>
+
+    <section  id="projects" class="projects fade-in">
+        <h2>Projects</h2>
+
+
+        <div class="shop-section">
+        <div class="box1 box">
+            <div class="box-content">
+                <h3>TOKENIZER</h3>
+                <div class="box-image" style="background-image: url('fablecast.png');"></div>
+            <p>Developed a browser-based NLP tokenizer with real-time parsing and dynamic DOM interaction.
+                Deployed on Vercel and ensured responsive UI design.<p>
+             <div class="btn-container">
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href='https://github.com/priyanshi-478/Tokenizer'"
+              >
+                Github
+              </button>
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href='https://tokenizer-ten.vercel.app/'"
+              >
+                Live Demo
+              </button>
+            </div>
+            </div>
+        </div>
+        <div class="box2  box">
+            <div class="box-content">
+                <h3>Amazon Clone</h3>
+                <div class="box-image" style="background-image: url('amazonclone.png');"></div>
+            <p>A static clone of Amazon’s homepage using HTML, CSS, and JS.</p>
+             <div class="btn-container">
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href='https://github.com/priyanshi-478/AWT-PROJECT'"
+              >
+                Github
+              </button>
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href=''"
+              >
+                Live Demo
+              </button>
+            </div>
+         </div>
+        </div>
+        <div class="box3  box">
+            <div class="box-content">
+                <h3>AI Podcast Generator - Fabl Cast</h3>
+            <p>A full-stack tool to generate and edit podcasts using AI. Built with Next.js and Tailwind CSS</p>
+             <div class="box-image" style="background-image: url('box3_image.jpg');"></div>
+              <div class="btn-container">
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href=''"
+              >
+                Github
+              </button>
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href=''"
+              >
+                Live Demo
+              </button>
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact fade-in">
+        <h2>Contact Me</h2>
+        <p>Email: <a href="mailto:priyanshi@example.com">priyanshi@example.com</a></p>
+        <p>
+            <a href="https://www.linkedin.com/in/priyanshi-agrawal-51b60b2a2/" target="_blank">LinkedIn</a> |
+            <a href="https://github.com/priyanshi-478" target="_blank">GitHub</a>
+        </p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Priyanshi Agrawal. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
